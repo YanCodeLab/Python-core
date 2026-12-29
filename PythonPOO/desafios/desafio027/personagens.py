@@ -69,3 +69,15 @@ class Mago(Personagem):
         fator = randint(1, 100)
         self.vida += fator
         print(f'[blue]{self.nome}[/] conjurou magia de cura no ferimento, [green]recuperou {fator} pontos de vida[/]')
+
+
+class Assasino(Personagem):
+
+    def __init__(self, nome, vida):
+        super().__init__(nome, vida)
+        self.golpes = ['Corte das Sombras', 'Investida Sombria', 'Execução do Monarca']
+
+    def curar(self):
+        fator = randint(1,100)
+        self.vida += fator
+        print(f'[blue]{self.nome}[/] absorveu as sombras ao seu redor e  [green]recuperou {fator} pontos de vida[/]')
